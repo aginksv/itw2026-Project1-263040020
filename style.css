@@ -1,0 +1,14 @@
+:root {
+  --ink: #14213d;
+  --paper: #fbfaf6;
+  --mist: #eaedf2;
+  --sun: #f5c518;
+  --muted: #475266;
+  --line: #c5ccd8;
+
+  --font-head: Rockwell, "Roboto Slab", "Rockwell Nova", Georgia, serif;
+  --font-body: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", sans-serif;
+
+  --wrap: 68rem;
+  --speed: 250ms;
+}
