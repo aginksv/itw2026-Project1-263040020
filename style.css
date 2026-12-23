@@ -241,3 +241,29 @@ a:focus-visible,
   margin: 0 0 16px;
   color: #cbd5e1;
 }
+.facts {
+  margin: 0;
+  padding: 24px;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+}
+
+.fact + .fact {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #334155;
+}
+
+.fact dt {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #94a3b8;
+}
+
+.fact dd {
+  margin: 4px 0 0;
+  font-weight: 600;
+}
