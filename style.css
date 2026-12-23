@@ -298,3 +298,54 @@ a:focus-visible,
 .skill-group li + li {
   margin-top: 6px;
 }
+.project-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.project {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #1e293b;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.project:hover {
+  transform: translateY(-4px);
+  border-color: #2dd4bf;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+}
+
+.project-media {
+  margin: 0;
+  border-bottom: 1px solid #334155;
+}
+
+.project-media img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.project-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 20px;
+}
+
+.project-body h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.project-body p {
+  margin: 0 0 20px;
+  color: #cbd5e1;
+  font-size: 15px;
+  flex: 1;
+}
