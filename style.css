@@ -150,3 +150,47 @@ a:focus-visible,
   line-height: 1.15;
   letter-spacing: -0.03em;
 }
+.tagline {
+  margin: 0 0 28px;
+  font-size: 18px;
+  color: #cbd5e1;
+  max-width: 50ch;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  background-color: #2dd4bf;
+  color: #0f172a;
+}
+
+.btn-primary:hover {
+  background-color: #14b8a6;
+}
+
+.btn-ghost {
+  border: 1px solid #334155;
+  color: #f8fafc;
+}
+
+.btn-ghost:hover {
+  border-color: #2dd4bf;
+  color: #2dd4bf;
+}
