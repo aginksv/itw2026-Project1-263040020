@@ -125,3 +125,28 @@ a:focus-visible,
   color: #cbd5e1;
   transition: color 0.2s ease;
 }
+.nav-list a:hover {
+  color: #2dd4bf;
+}
+
+.hero {
+  padding: 72px 0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.hero-text {
+  animation: muncul 0.7s ease-out both;
+}
+
+.hero-text h1 {
+  margin: 0 0 12px;
+  font-size: 48px;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
