@@ -48,6 +48,15 @@
 - cd itw2026-Project1-263040020
 - Buka index.html di browser. Tidak perlu instalasi apa pun.
 
+## AI LOG
+
+- | TANGGAL | TOOLS | UNTUK APA | YANG DI AMBIL |
+
+- |11-12-2026|CLAUDE|REFERENSI HTML|TEMANYA|
+- |12-12-2026|CLAUDE|REFERENSI CSS|TEMANYA|
+- |26-12-2026|CLAUDE|CEK RESPONSIV|RIVIEW|
+- |29-12-2026|CLAUDE|CEK KESALAHAN CODINGAN|PERBAIKANNYA|
+
 ## Projek yang Ditampilkan
 
 - Streamer Page	Web kecil berisi informasi tentang streamer
